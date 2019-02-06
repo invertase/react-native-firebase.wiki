@@ -48,7 +48,7 @@ layout: overview
               title="Releases"
               color="#9C27B0"
           >
-              Keep up to date with the features an fixes in our versioned release guides. The latest version is v5.x.x.
+              Keep up to date with the features an fixes in our versioned release guides. The latest version is {{ latest_version }}.
           </List.Item>
           <List.Item
               to="/faqs"
@@ -80,7 +80,7 @@ layout: overview
               title="Feedback"
               color="#FFC107"
           >
-              Do you have a feature request or would like to provide constructive feedback to the libary?
+              Do you have a feature request or would like to provide constructive feedback to the library?
               Add a request to our Canny board.
           </List.Item>
           <List.Item
