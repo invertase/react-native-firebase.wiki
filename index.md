@@ -48,7 +48,7 @@ layout: overview
               title="Releases"
               color="#9C27B0"
           >
-              Keep up to date with the features an fixes in our versioned release guides. The latest version is {{ latest_version }}.
+              Keep up to date with the features an fixes in our versioned release guides.
           </List.Item>
           <List.Item
               to="/faqs"
