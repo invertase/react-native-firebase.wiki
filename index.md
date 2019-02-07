@@ -97,7 +97,7 @@ layout: overview
     <Grid.Item>
         <Heading 
           el="h3"
-          actions={[<Anchor to="https://github.com/invertase/react-native-firebase">invertase/react-native-firebase</Anchor>]}
+          actions={[<Anchor href="https://github.com/invertase/react-native-firebase">invertase/react-native-firebase</Anchor>]}
         >
           Github
         </Heading>
