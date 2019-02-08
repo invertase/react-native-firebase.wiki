@@ -59,6 +59,14 @@ layout: overview
               Have a question? It may be answered in our of our Frequently Asked Questions.
           </List.Item>
           <List.Item
+              to="/search"
+              icon="search"
+              title="Search"
+              color="#4CAF50"
+          >
+              Struggling to find what you're after? Our comprehensive search covers everything from guides to module methods!
+          </List.Item>
+          <List.Item
               to="/support"
               icon="bug_report"
               title="Support"
@@ -95,10 +103,7 @@ layout: overview
       </List>
     </Grid.Item>  
     <Grid.Item>
-        <Heading 
-          el="h3"
-          actions={[<Anchor href="https://github.com/invertase/react-native-firebase">invertase/react-native-firebase</Anchor>]}
-        >
+        <Heading el="h3">
           Github
         </Heading>
         <GithubCard org="invertase" repo="react-native-firebase" />
