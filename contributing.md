@@ -10,7 +10,7 @@ Thank you for thinking about contributing to React Native Firebase. The library 
 <Grid>
 	<Block
 		title="Issues & PRs"
-		to="/contributing/issues-prs
+		to="/contributing/issues-prs"
 	>
 		Helping out with Issues and Pull Requests is a great place to start, even with little knowledge about the library!
 	</Block>
