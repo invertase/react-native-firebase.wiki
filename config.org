@@ -16,3 +16,8 @@ versions:
   latest: v6
   branches:
     v6: master
+header:
+- "/"
+- "/guides"
+- "/v6/installation"
+- "/v6/reference"
