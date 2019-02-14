@@ -39,10 +39,10 @@ Thank you for thinking about contributing to React Native Firebase. The library 
 		Hosting a meeting or event which features React Native Firebase? Let us know and we may be able to send some goodies or attend.
 	</Block>
 	<Block
-		title="Community"
-		to="/contributing/community"
+		title="Discord"
+		to="/contributing/discord"
 	>
-		Hosting a meeting or event which features React Native Firebase? Let us know and we may be able to send some goodies or attend.
+		Our active Discord server is a great place to get involved in complex discussions about issues and solutions.
 	</Block>
 </Grid>
 
