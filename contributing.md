@@ -7,7 +7,7 @@ description: Interested in contributing to the library but don't know where to s
 
 Thank you for thinking about contributing to React Native Firebase. The library wouldn't be where it is today without contributions from the Open Source community. Getting involved in Open Source improves both your reputation and knowledge - there is plenty of areas to get started with:
 
-<Grid gap="1">
+<Grid>
 	<Block
 		icon="error_outline"
 		color="#2196f3"
