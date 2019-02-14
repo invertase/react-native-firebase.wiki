@@ -30,7 +30,7 @@ import com.google.firebase.database.FirebaseDatabase;
 
 3. Add the `setPersistenceEnabled` method to your `onCreate` method:
 
-```js{4}:title=Foobar
+```java{4}
 @Override
 public void onCreate(Bundle savedInstanceState) {
 	super.onCreate(savedInstanceState);
