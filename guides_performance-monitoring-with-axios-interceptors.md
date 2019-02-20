@@ -1,6 +1,7 @@
 ---
 title: Monitor HTTP request performance with Firebase Performance Monitoring and Axios
 description: Automatically add Firebase Performance Monitoring HttpMetric's to every Axios request.
+author: salakar
 tags:
   - perf
   - axios
