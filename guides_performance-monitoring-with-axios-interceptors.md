@@ -1,5 +1,5 @@
 ---
-title: Monitor HTTP request performance with Firebase Performance Monitoring and Axios
+title: Firebase Performance Monitoring and Axios
 description: Automatically add Firebase Performance Monitoring HttpMetric's to every Axios request.
 author: salakar
 tags:
@@ -8,7 +8,9 @@ tags:
   - http
 ---
 
-# Axios Interceptors
+# Monitor HTTP request performance with Firebase Performance Monitoring and Axios
+
+## Axios Interceptors
 
 [Axios](https://github.com/axios/axios) allows you to intercept requests or responses before they are handled by `then` or `catch`.
 
@@ -22,7 +24,7 @@ import { firebase } from '@react-native-firebase/perf';
 ```
 
 
-## Request Interceptor
+### Request Interceptor
 
 ```js
 axios.interceptors.request.use(async function (config) {
@@ -37,7 +39,7 @@ axios.interceptors.request.use(async function (config) {
 });
 ```
 
-## Response Interceptor
+### Response Interceptor
 
 ```js
 axios.interceptors.response.use(async function (response) {
