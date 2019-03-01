@@ -9,7 +9,7 @@ First, thank you for considering contributing to React Native Firebase! It's peo
 
 We welcome any type of contribution, not just code. You can help with;
 
-<Grid>
+<Grid columns="2">
 	<Block
 		icon="error_outline"
 		color="#2196f3"
