@@ -7,7 +7,7 @@ description: React Native Firebase
 
 React Native Firebase is a well tested, feature rich modular Firebase implementation for React Native. Supporting both iOS & Android platforms with over 15 Firebase services.
 
-## Getting Started
+## Getting Started
 
 There are a number of ways to get started with React Native Firebase:
 
