@@ -1,111 +1,51 @@
 ---
-title: Overview
+title: Introduction
 description: React Native Firebase
-layout: overview
 ---
 
-<Grid columns={3} gap={40}>
-  <Card
-    icon="devices_other"
-    title="Installation"
-    color="#2196F3"
-    to="/{{ latest_version }}/installation"
-  >
-    Install React Native Firebase with our step by step guide for
-    JavaScript, Android & iOS.
-  </Card>
-  <Card
-    icon="school"
-    title="Guides"
-    color="#4CAF50"
-    to="/guides"
-  >
-    Getting started with React Native Firebase, or looking for 
-    advanced topics? Our guides are a great place to start.
-  </Card>
-  <Card
-    icon="layers"
-    title="Reference"
-    color="#00BCD4"
-    to="/{{ latest_version }}/reference"
-  >
-    Start your next project with full module API reference,
-    descriptions and examples.
-  </Card>
+# React Native Firebase
+
+React Native Firebase is a well tested, feature rich modular Firebase implementation for React Native. Supporting both iOS & Android platforms with over 15 Firebase services.
+
+## Getting Started
+
+There are a number of ways to get started with React Native Firebase:
+
+<Grid>
+	<Block
+		title="Quick Start"
+		to="/quick-start"
+		icon="star_rate"
+		color="#2196F3"
+	>
+		Get up and running in less than 5 minutes with the quick start tutorial. 
+  	</Block>
+	<Block
+		title="Guides"
+		to="/guides"
+		icon="school"
+		color="#4CAF50"
+	>
+		Guides cover both basic and advanced topics for all of the Firebase modules.
+  	</Block>
+	<Block
+		title="Reference"
+		to="/<< latest_version/reference"
+		icon="layers"
+		color="#9C27B0"
+	>
+		Jump straight into the API reference, covering every method, class and more.
+  	</Block>
 </Grid>
 
-## Supported Firebase Products
+## Learn More
 
-<FirebaseProducts />
+The React Native Firebase documentation is a great place to get started, however if you're looking to learn more about the library, struggling to find what you're after or thinking about contributing, check out these resources:
 
-<Grid columns={2} gap={50}>
-    <Grid.Item>
-      <Heading el="h3">Resources</Heading>
-      <List>
-          <List.Item
-              to="/releases"
-              icon="cake"
-              title="Releases"
-              color="#9C27B0"
-          >
-              Keep up to date with the features an fixes in our versioned release guides.
-          </List.Item>
-          <List.Item
-              to="/faqs"
-              icon="question_answer"
-              title="Frequently Asked Questions"
-              color="#1e88e5"
-          >
-              Have a question? It may be answered in our of our Frequently Asked Questions.
-          </List.Item>
-          <List.Item
-              to="/search"
-              icon="search"
-              title="Search"
-              color="#4CAF50"
-          >
-              Struggling to find what you're after? Our comprehensive search covers everything from guides to module methods!
-          </List.Item>
-          <List.Item
-              to="/support"
-              icon="bug_report"
-              title="Support"
-              color="#f44336"
-          >
-              Found a bug or need further help with the library - find out how and where you can get support.
-          </List.Item>
-          <List.Item
-              to="/contributing"
-              icon="favorite"
-              title="Contributing"
-              color="#E91E63"
-          >
-              Interested in contributing to the library but don't know where to start?
-          </List.Item>
-          <List.Item
-              to="/feedback"
-              icon="build"
-              title="Feedback"
-              color="#FFC107"
-          >
-              Do you have a feature request or would like to provide constructive feedback to the library?
-              Add a request to our Canny board.
-          </List.Item>
-          <List.Item
-              to="https://discordapp.com/invite/XsKpw4"
-              icon="chat_bubble"
-              title="Community Chat"
-              color="#7289DA"
-          >
-              Our active and helpful community chat can be found on our Discord server.
-              <Discord />
-          </List.Item>
-      </List>
-    </Grid.Item>  
-    <Grid.Item>
-        <Heading el="h3">
-          Github
-        </Heading>
-        <GithubCard org="invertase" repo="react-native-firebase" />
-    </Grid.Item>
-</Grid>
+- [Frequently Asked Questions](/faqs): There's a good chance your question has already been asked before. 
+- [Feedback](/feedback): Your feedback, good or bad, is important to us. Our Canny board lets us prioritise what's important for you.
+- [Contributing](/contributing): Contributing is a great way to improve your understanding of React Native Firebase and boosts your profile in the Open Source Community. Whether you're a beginner or advanced user, there are many ways to help contribute.
+- [Search](/search): Using [Algolia](https://www.algolia.com) powered search, every aspect of the library from guides to methods is only a letter way.
+- [Releases](/releases): Keep up to date with the latest changes and features with comprehensive release notes.
+- [Community Chat](https://discordapp.com/invite/XsKpw4): The active Discord server is a great place to discuss React Native Firebase.
+
