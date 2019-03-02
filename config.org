@@ -20,7 +20,7 @@ menu:
 - text: Docs
   to: "/"
 - text: Modules
-  to: "/<< latest_version >>"
+  to: "/v6"
 - text: Guides
   to: "/guides"
 - text: FAQs
