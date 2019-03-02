@@ -16,8 +16,16 @@ versions:
   latest: v6
   branches:
     v6: master
-header:
-- "/"
-- "/guides"
-- "/v6/installation"
-- "/v6/reference"
+menu:
+- text: Docs
+  to: "/"
+- text: Modules
+  to: "/<< latest_version >>"
+- text: Guides
+  to: "/guides"
+- text: FAQs
+  to: "/faqs"
+- text: Feedback
+  to: "/feedback"
+- text: Contributing
+  to: "/contributing"
